@@ -1,0 +1,158 @@
+.series-detail {
+  max-width: 100%;
+}
+
+.series-header {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+
+.series-banner {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: cover;
+}
+
+.series-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.series-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.series-year {
+  font-size: 16px;
+  color: #6b6b6b;
+  margin-bottom: 16px;
+  font-weight: 400;
+}
+
+.series-description {
+  font-size: 16px;
+  color: #1a1a1a;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  font-weight: 400;
+}
+
+.series-genres {
+  font-size: 14px;
+  color: #6b6b6b;
+  font-weight: 400;
+}
+
+.seasons-section,
+.movies-section {
+  margin-bottom: 48px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 24px;
+  letter-spacing: -0.3px;
+}
+
+.season-selector {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.season-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  background-color: transparent;
+  color: #1a1a1a;
+  border: 1px solid #1a1a1a;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.season-button:hover {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.season-button.active {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.loading-text {
+  padding: 32px;
+  text-align: center;
+  color: #6b6b6b;
+  font-size: 16px;
+}
+
+.episodes-list,
+.movies-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.episode-item,
+.movie-item {
+  padding: 16px 24px;
+  border: 1px solid #e0e0e0;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.episode-item:hover,
+.movie-item:hover {
+  border-color: #1a1a1a;
+  background-color: #fafafa;
+}
+
+.episode-number,
+.movie-number {
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b6b6b;
+  min-width: 60px;
+}
+
+.episode-title,
+.movie-title {
+  font-size: 16px;
+  color: #1a1a1a;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .series-header {
+    flex-direction: column;
+  }
+
+  .series-banner {
+    max-width: 100%;
+  }
+
+  .series-title {
+    font-size: 28px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+}
+

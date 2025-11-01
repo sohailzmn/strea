@@ -1,0 +1,138 @@
+.video-player-container {
+  min-height: 100vh;
+  padding: 32px;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.back-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  background-color: transparent;
+  color: #1a1a1a;
+  border: 1px solid #1a1a1a;
+  cursor: pointer;
+  margin-bottom: 32px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.back-button:hover {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.video-wrapper {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #000000;
+  margin-bottom: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.video-player {
+  width: 100%;
+  height: 100%;
+}
+
+.video-loading,
+.video-error {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.video-error-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.9);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  text-align: center;
+  z-index: 10;
+}
+
+.video-error-overlay p {
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+.video-error-hint {
+  font-size: 14px;
+  color: #9b9b9b;
+  margin-top: 8px;
+}
+
+.video-error-url {
+  font-size: 12px;
+  color: #6b6b6b;
+  word-break: break-all;
+  margin-top: 16px;
+  font-family: monospace;
+}
+
+.video-info {
+  padding: 0;
+}
+
+.video-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.video-year {
+  font-size: 16px;
+  color: #6b6b6b;
+  margin-bottom: 24px;
+  font-weight: 400;
+}
+
+.video-original-title {
+  font-size: 16px;
+  color: #6b6b6b;
+  font-style: italic;
+  margin-bottom: 24px;
+  font-weight: 400;
+}
+
+.video-description {
+  font-size: 16px;
+  color: #1a1a1a;
+  line-height: 1.6;
+  font-weight: 400;
+  max-width: 800px;
+}
+
+@media (max-width: 768px) {
+  .video-player-container {
+    padding: 24px;
+  }
+
+  .back-button {
+    margin-bottom: 24px;
+  }
+
+  .video-wrapper {
+    margin-bottom: 32px;
+  }
+
+  .video-title {
+    font-size: 24px;
+  }
+}
+
